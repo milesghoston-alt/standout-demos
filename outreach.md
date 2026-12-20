@@ -17,7 +17,7 @@ I'm Miles with The Standout, a small business in Sacramento. I saw [Business Nam
 
 Take a look. It has your services, hours, a click-to-call button, and a map link. It's yours to keep if you like it. If you want it live on your own address, the whole site is $397 one time. There is no catch and no obligation.
 
-Do you want it? Just reply "yes" and I'll send the next steps.
+Do you want it? Just reply "yes" and I'll send the next steps. You can see all Moon Buff offers here: https://milesghoston-alt.github.io/pay.html
 
 Miles "Ghost" Ghoston
 The Standout, a Moon Buff business
@@ -35,7 +35,7 @@ Just checking in on the free website preview I built for [Business Name]:
 
 [DEMO LINK]
 
-If you want it, it's $397 one time, and I'll make any edits you need before it goes live. If it's not for you, no problem. Tell me and I won't email again about it.
+If you want it, it's $397 one time, and I'll make any edits you need before it goes live. All Moon Buff offers: https://milesghoston-alt.github.io/pay.html If it's not for you, no problem. Tell me and I won't email again about it.
 
 Miles "Ghost" Ghoston
 The Standout, a Moon Buff business
@@ -62,4 +62,4 @@ If they say "not interested, don't contact me":
 "Understood. I won't contact you again." Mark the lead "opt out" and remove it from all lists.
 
 If they say yes:
-"Perfect. I'll send the secure card link right now. Once it clears, we'll put the site on your own address and make any edits you want."
+"Perfect. I'll send the secure card link right now. Once it clears, we'll put the site on your own address and make any edits you want." (If asked to pay on the spot, send the pay page: https://milesghoston-alt.github.io/pay.html - card links for the website are restored there first.)
