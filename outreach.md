@@ -52,6 +52,11 @@ The hook:
 If yes:
 "Great. What's the best number or email? The site is $397 one time if you want it live on your own web address. There's also an optional $25 a month plan for updates. No pressure. Take a look at the link and tell me what you think."
 
+## Payment links (live, checked 2026-12-20)
+- The Standout Website - $397.00 USD one time - card, Apple Pay, Google Pay: https://buy.stripe.com/14A4gy0JrgGjbspexJ8ww0c
+- Listing Lift - $49.00 USD one time - card, Apple Pay, Google Pay: https://buy.stripe.com/28E00i2Rzcq32VTblx8ww00
+- Old Listing Lift link 28E00i2Rzc2VTblx8ww00 is broken (Stripe 404). Do not send it.
+
 If they ask about the price:
 "$397 once for the website. If you want me to keep it updated after that, it's $25 a month, and you can cancel any time. There's no charge to look at the preview."
 
@@ -62,4 +67,4 @@ If they say "not interested, don't contact me":
 "Understood. I won't contact you again." Mark the lead "opt out" and remove it from all lists.
 
 If they say yes:
-"Perfect. I'll send the secure card link right now. Once it clears, we'll put the site on your own address and make any edits you want." (If asked to pay on the spot, send the pay page: https://milesghoston-alt.github.io/pay.html - card links for the website are restored there first.)
+"Perfect. I'll send the secure card link right now. Once it clears, we'll put the site on your own address and make any edits you want." (If asked to pay on the spot, send the secure card link for The Standout Website: https://buy.stripe.com/14A4gy0JrgGjbspexJ8ww0c - or the pay page: https://milesghoston-alt.github.io/pay.html)
