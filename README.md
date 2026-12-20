@@ -21,5 +21,7 @@ A Moon Buff business. We find small local businesses with no website, build a re
 - `outreach-ready.md` - ready first + follow-up email for every lead with a public email
 - `call-sheet.md` - call list for Buffy
 - `STATUS.md` - current status, live URLs, what is blocked
+- `PAY-LINKS.md` - every payment link, what works now, and what is blocked
+- Pay page: https://milesghoston-alt.github.io/pay.html
 
 Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
