@@ -1,0 +1,30 @@
+name: Mirror live demos
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get live site source
+        uses: actions/checkout@v4
+        with:
+          repository: milesghoston-alt/milesghoston-alt.github.io
+          path: src
+      - name: Copy demos and leads into this repo
+        run: |
+          rsync -a --exclude .git --exclude .github --exclude README.md src/ ./
+          rm -rf src
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Mirror demo site from live repo [skip ci]" || echo "no changes"
+          git push
