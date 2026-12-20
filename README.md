@@ -4,19 +4,22 @@ A Moon Buff business. We find small local businesses with no website, build a re
 
 ## Live demo sites
 
-- Public host: https://milesghoston-alt.github.io/ (57 previews, one folder per lead)
+- Public host: https://milesghoston-alt.github.io/ (109 previews, one folder per lead)
 - Example: https://milesghoston-alt.github.io/norms-barber-shop/
 - Source of truth: repo `milesghoston-alt/milesghoston-alt.github.io` (GitHub Pages, free)
-- This repo keeps a copy of the demos, leads, builder and docs.
+- This repo keeps a copy of the demos, leads, builder, call sheet and docs.
 
 ## Files
 
-- `leads.csv` - 57 real Sacramento-area small businesses with no website on their Yelp listing (checked 2026-12-20)
+- `leads.csv` - 109 real Sacramento-area small businesses with no website on their Yelp listing (checked 2026-12-20)
+- `leads.psv` - source rows that generate `leads.csv`
 - `build_demos.py` - turns each lead into `<slug>/index.html` + `styles.css`
-- `gen_outreach.py` - writes `outreach-ready.md`
+- `gen_outreach.py` - writes `outreach-ready.md` (10 leads with a public email)
+- `gen_call_sheet.py` - writes `call-sheet.md` (every lead with a phone)
 - `offer.md` - price and what the buyer gets
 - `outreach.md` - email templates and phone script
-- `outreach-ready.md` - 15 personalized first emails + follow-ups, ready to send
+- `outreach-ready.md` - ready first + follow-up email for every lead with a public email
+- `call-sheet.md` - call list for Buffy
 - `STATUS.md` - current status, live URLs, what is blocked
 
 Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.

@@ -19,9 +19,9 @@ jobs:
         with:
           repository: milesghoston-alt/milesghoston-alt.github.io
           path: src
-      - name: Copy demos and leads into this repo
+      - name: Copy demos, leads and docs into this repo
         run: |
-          rsync -a --exclude .git --exclude .github --exclude README.md src/ ./
+          rsync -a --delete --exclude .git --exclude .github --exclude README.md --exclude STATUS.md --exclude offer.md --exclude outreach.md src/ ./
           rm -rf src
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
